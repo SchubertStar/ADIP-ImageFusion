@@ -1,0 +1,3 @@
+[submodule "Harvard-Medical-Image-Fusion-Datasets"]
+	path = Harvard-Medical-Image-Fusion-Datasets
+	url = git@github.com:SchubertStar/IM-BaIP-IBVR.git
