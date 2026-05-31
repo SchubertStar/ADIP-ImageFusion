@@ -1,5 +1,4 @@
 function q = guidedfilter(I, p, r, eps)
-% Native DIPimage implementation of the Guided Filter.
 % I: Guidance image (dip_image)
 % p: Filtering input image / weight map (dip_image)
 % r: Window radius
