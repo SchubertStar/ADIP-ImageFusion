@@ -10,7 +10,7 @@ function D_fused = fuse_detail(D1, D2, window_size)
 
     % Consistency verification (majority filter)
     map_clean = bwmorph(map, 'majority');
-    
+
     % Coefficient selection
     D_fused = zeros(size(D1));
     D_fused(map_clean) = D1(map_clean);
